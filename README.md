@@ -15,9 +15,9 @@
          rm -rf feeds/luci/applications/luci-app-ttyd
 
 
-       src-git Plugin https://github.com/Little-ku/Plugin.git
-       #src-git Plugin https://github.com/Little-ku/Plugin.git;lede-23.05
-       #src-git Plugin https://github.com/Little-ku/Plugin.git;lede-18.06
+       src-git Plugin https://github.com/Kevin-R1/Plugin.git
+       #src-git Plugin https://github.com/Kevin-R1/Plugin.git;lede-23.05
+       #src-git Plugin https://github.com/Kevin-R1/Plugin.git;lede-18.06
        
        
        ./scripts/feeds update -a
